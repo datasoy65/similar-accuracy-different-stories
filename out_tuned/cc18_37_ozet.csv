@@ -1,0 +1,2 @@
+dataset,rashomon,eps,lam,consensus_halfsplit_tau,single_halfsplit_tau_mean
+cc18_37,"lr,rf,xgb,mlp",0.017345975318463068,0.0,0.9285714285714285,0.8809523809523806

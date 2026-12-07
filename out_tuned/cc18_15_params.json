@@ -1,0 +1,23 @@
+{
+ "lr": {
+  "C": 0.13130280280658593
+ },
+ "rf": {
+  "max_depth": 3,
+  "min_samples_leaf": 2,
+  "n_estimators": 465
+ },
+ "xgb": {
+  "learning_rate": 0.049213270287581094,
+  "max_depth": 6,
+  "n_estimators": 153,
+  "subsample": 0.6598699468734732
+ },
+ "mlp": {
+  "alpha": 0.0018873257833005642,
+  "hidden_layer_sizes": [
+   64
+  ],
+  "learning_rate_init": 0.0006750312521595928
+ }
+}

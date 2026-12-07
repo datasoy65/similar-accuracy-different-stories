@@ -1,0 +1,6 @@
+logs/
+figs4/
+__pycache__/
+*.pyc
+.DS_Store
+results4/*.csv

@@ -1,0 +1,2 @@
+n,d,n_classes,imbalance,mean_abs_spearman,dataset,did,seconds
+583,10,2,2.4910179640718564,0.2532576061536546,cc18_1480,1480,194.43599319458008

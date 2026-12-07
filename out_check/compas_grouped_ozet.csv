@@ -1,0 +1,2 @@
+dataset,rashomon,eps,lam,consensus_halfsplit_tau,single_halfsplit_tau_mean
+compas_grouped,"lr,xgb,mlp",0.01,0.0,1.0,0.8703703703703705

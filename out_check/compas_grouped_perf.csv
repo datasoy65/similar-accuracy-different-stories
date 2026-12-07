@@ -1,0 +1,5 @@
+dataset,model,ba_mean,ba_sd,in_set,best,eps
+compas_grouped,lr,0.6686603904163794,0.02263625177928657,True,True,0.01
+compas_grouped,rf,0.6153333514210094,0.027999609259350224,False,False,0.01
+compas_grouped,xgb,0.6600922504374986,0.015126667541686315,True,False,0.01
+compas_grouped,mlp,0.6634062477913407,0.019594082420135175,True,False,0.01

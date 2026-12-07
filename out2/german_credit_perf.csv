@@ -1,0 +1,5 @@
+dataset,model,ba_mean,ba_sd,in_set,best,eps
+german_credit,lr,0.6564625850340137,0.039012813002460886,False,False,0.01
+german_credit,rf,0.6312925170068027,0.028602006457085806,False,False,0.01
+german_credit,xgb,0.6756802721088435,0.02411863379102597,True,True,0.01
+german_credit,mlp,0.6625850340136055,0.0502089668179767,False,False,0.01
